@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlos Mauricio Velázquez (@cibermonk) — Economía, Finanzas e IA</title>
+  <meta name="description" content="Portafolio bilingüe de Carlos Mauricio Velázquez (@cibermonk): simuladores interactivos de economía y finanzas, Agent Skills y herramientas con IA." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>Carlos Mauricio Velázquez</span>
+        <span class="handle">@cibermonk</span>
+      </a>
+      <nav class="nav-actions">
+        <a href="#proyectos" class="nav-link" data-i18n="nav_projects">Proyectos</a>
+        <a href="#stack" class="nav-link" data-i18n="nav_stack">Stack</a>
+        <a href="#contacto" class="nav-link" data-i18n="nav_contact">Contacto</a>
+        <button type="button" id="lang-toggle" class="lang-btn" aria-label="Cambiar idioma / Switch language">
+          EN / ES
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="hero_eyebrow">Economía · Finanzas · Inteligencia Artificial</span>
+          <h1 data-i18n="hero_title">Simuladores educativos y herramientas prácticas con IA</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            Soy Carlos Mauricio Velázquez, economista y profesor. Construyo laboratorios interactivos para aprender economía y finanzas en el aula, junto con Agent Skills de bajo consumo para automatizar flujos reales.
+          </p>
+          <div class="hero-ctas">
+            <a href="#proyectos" class="btn primary" data-i18n="hero_cta_projects">Explorar proyectos</a>
+            <a href="https://github.com/mauriciovelazquez-coder" target="_blank" rel="noopener noreferrer" class="btn secondary" data-i18n="hero_cta_github">Ver GitHub</a>
+          </div>
+        </div>
+
+        <aside class="spotlight-card">
+          <div class="spotlight-badge" data-i18n="spotlight_badge">Nuevo lanzamiento · Open Source</div>
+          <h2>Product Photo Studio Skill</h2>
+          <p data-i18n="spotlight_desc">
+            Skill bilingüe multiplataforma para fotografía de producto: recorte PNG transparente local (0 tokens con Apple Vision o rembg) + fondos con Gemini, OpenAI, Canva o imagen local.
+          </p>
+          <div class="cmd-box">
+            <code id="install-cmd">npx skills add mauriciovelazquez-coder/product-photo-studio-skill</code>
+            <button type="button" id="copy-cmd-btn" class="copy-btn" data-i18n="copy_btn">Copiar</button>
+          </div>
+          <div class="spotlight-links">
+            <a href="https://github.com/mauriciovelazquez-coder/product-photo-studio-skill" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="view_repo">Ver repositorio →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 data-i18n="projects_title">Proyectos Públicos</h2>
+            <p class="section-sub" data-i18n="projects_sub">Simuladores interactivos en vivo, herramientas con IA y desarrollo web.</p>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar proyectos">
+            <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filter_all">Todos</button>
+            <button type="button" class="filter-btn" data-filter="econ" data-i18n="filter_econ">Economía &amp; Finanzas</button>
+            <button type="button" class="filter-btn" data-filter="ai" data-i18n="filter_ai">IA &amp; Web</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <h2 data-i18n="stack_title">Stack &amp; Enfoque</h2>
+        <p class="section-sub" data-i18n="stack_sub">Combinando claridad pedagógica, automatización local y diseño limpio.</p>
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3 data-i18n="stack_1_title">Simuladores &amp; Docencia</h3>
+            <p data-i18n="stack_1_desc">Modelos interactivos en HTML5, CSS y JavaScript sin dependencias pesadas para política monetaria, fintech, cripto y estrategia financiera.</p>
+          </div>
+          <div class="stack-card">
+            <h3 data-i18n="stack_2_title">Agent Skills &amp; MCP</h3>
+            <p data-i18n="stack_2_desc">Orquestación de agentes compatible con Antigravity, Claude Code, Codex y Cursor, priorizando procesos locales con mínimo gasto de tokens.</p>
+          </div>
+          <div class="stack-card">
+            <h3 data-i18n="stack_3_title">Procesamiento Multimedia Local</h3>
+            <p data-i18n="stack_3_desc">Segmentación nativa con Apple Vision (Swift) en macOS y rembg en Windows/Linux, composición y retoque con Python y Pillow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact-box">
+        <div>
+          <h2 data-i18n="contact_title">¿Colaboramos?</h2>
+          <p data-i18n="contact_desc">Disponible para proyectos educativos, simuladores interactivos y herramientas prácticas con IA.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:mauriciovelazquez@espacio3i.com" class="btn primary">mauriciovelazquez@espacio3i.com</a>
+          <a href="https://github.com/mauriciovelazquez-coder" target="_blank" rel="noopener noreferrer" class="btn secondary">GitHub @mauriciovelazquez-coder</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Carlos Mauricio Velázquez (@cibermonk)</span>
+      <span data-i18n="footer_note">Publicado con GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
